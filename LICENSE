@@ -1,0 +1,73 @@
+black-project License
+Non-Commercial Personal Study License (All Rights Reserved)
+
+Copyright (c) 2025 miluSam. All Rights Reserved.
+
+================================================================================
+中文许可声明（非商业个人学习许可 · 保留所有权利）
+================================================================================
+
+版权所有 (c) 2025 miluSam。保留所有权利（All Rights Reserved）。
+
+1. 版权归属
+   本仓库（black-project）及其全部源代码、文档、界面与相关资源（统称“本软件”）的所有知识产权
+   与版权均归 miluSam（“版权方”）独家所有。
+
+2. 有限许可（仅限个人学习与本地非商业体验）
+   版权方仅授予自然人个人一项有限的、非独占的、不可转让的、不可再许可且可撤销的许可，
+   允许您出于个人学习、技术研究与个人本地体验之目的查看、克隆、编译并在个人设备上运行本软件。
+   GitHub 平台规则下的公开浏览及用于个人学习或提交 Pull Request 的 Fork 不构成任何商业授权
+   或对外二次分发授权。
+
+3. 严格禁止事项
+   未经版权方 miluSam 事先书面授权，严禁：
+   (a) 商业使用：用于任何直接或间接的商业目的（出售、出租、收费服务/SaaS、集成至商业产品、
+       广告或付费变现、企业/机构内部商业生产使用等）；
+   (b) 二次分发与再发布：向第三方公开或私下分发、再发布、镜像托管、打包分发或套壳发布本软件
+       及其任何修改/衍生版本；
+   (c) 去除署名：删除、篡改或隐藏本软件中的版权声明、作者署名或本许可文件。
+
+4. 商业及分发授权
+   如需商业使用或二次分发授权，请通过官方 GitHub 仓库联系版权方 miluSam 另行签署书面协议：
+   https://github.com/miluSam/black-project
+
+5. 免责声明
+   本软件按“现状”（AS IS）提供，不附带任何明示或默示担保。版权方不对因使用本软件产生的任何
+   直接或间接损害承担责任。
+
+================================================================================
+English License Terms (Source-Available, Non-Commercial, No Redistribution)
+================================================================================
+
+Copyright (c) 2025 miluSam. All Rights Reserved.
+
+1. Ownership
+   All rights, title, and interest in and to this repository (black-project) and
+   all associated source code, documentation, and assets (the "Software") remain
+   the exclusive property of miluSam (the "Copyright Holder").
+
+2. Limited Permission (Personal Non-Commercial Study Only)
+   The Copyright Holder grants you a limited, non-exclusive, non-transferable,
+   non-sublicensable, revocable permission solely for personal, non-commercial
+   study, research, and local evaluation to view, clone, build, and run the
+   Software on your personal device. Public viewing and forking on GitHub
+   strictly under the GitHub Terms of Service for personal study or submitting
+   Pull Requests do not grant any right to redistribute or commercially exploit
+   the Software.
+
+3. Restrictions (No Commercial Use & No Redistribution)
+   Without prior express written permission from miluSam, you may NOT:
+   (a) use the Software, in whole or in part, for any direct or indirect
+       commercial purpose;
+   (b) distribute, redistribute, republish, mirror, sublicense, package, or make
+       available to any third party any copy or derivative work of the Software;
+   (c) remove, alter, or obscure any copyright notice or this License file.
+
+4. Commercial & Distribution Licensing
+   For commercial or distribution inquiries, please contact miluSam via:
+   https://github.com/miluSam/black-project
+
+5. Disclaimer
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+   DAMAGES, OR OTHER LIABILITY ARISING FROM THE SOFTWARE.
