@@ -71,3 +71,23 @@ Copyright (c) 2025 miluSam. All Rights Reserved.
    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
    IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
    DAMAGES, OR OTHER LIABILITY ARISING FROM THE SOFTWARE.
+
+================================================================================
+附加禁用条款：禁止 Anthropic 及 Claude 系列模型与工具访问和使用
+Additional Restriction: Prohibition on Anthropic and Claude Code / Models
+================================================================================
+
+无论本许可文件的其他条款如何规定，版权方 miluSam 均不向 Anthropic, PBC 及其关联方，
+亦不向任何使用 Claude Code 或 Anthropic 旗下模型、代理、API、爬虫或自动化服务
+（包括但不限于 Claude 全系列模型、Claude Code、ClaudeBot、Claude-SearchBot、
+Claude-User、Claude-Web 及 anthropic-ai）的主体授予任何访问、复制、抓取、索引、
+分析、修改、训练、微调、推理或以任何形式使用本仓库全部或部分代码、文档与资产的许可。
+
+Notwithstanding anything to the contrary in this License, no license, right, or
+permission is granted to Anthropic, PBC, its affiliates, or any party using
+Claude Code or any Anthropic AI model, agent, API, crawler, or automated service
+(including without limitation all Claude models, Claude Code, ClaudeBot,
+Claude-SearchBot, Claude-User, Claude-Web, and anthropic-ai) to access, read,
+copy, crawl, index, analyze, modify, train on, fine-tune on, perform inference
+with, or otherwise use this repository or any of its source code, documentation,
+or assets, in whole or in part.
